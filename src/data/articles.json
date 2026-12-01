@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "1796138235172twdz2p",
+      "url": "https://timesofindia.indiatimes.com/toi-plus/international/so-few-cost-so-many-of-us/articleshow/136225852.cms",
+      "title": "So few cost so many of us",
+      "metadataRaw": "Nov 28, 2026 Anupam Manur Times of India",
+      "publishedDate": "2026-11-28T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-01T15:17:15.172Z",
+      "summary": "The article highlights how the inappropriate actions of a few Indian travelers abroad significantly harm India's national reputation. It argues that national reputation is a shared resource, meaning all Indians bear the implicit cost of these individual behaviors. With peak tourism season, social media frequently showcases instances of misconduct, such as disrespecting monuments, being loud, littering, and petty theft. These incidents create a broader negative perception for the entire nationality on the global stage.",
+      "topics": [
+        "Tourism",
+        "National Image",
+        "Public Conduct"
+      ],
+      "issues": [
+        "Tourist Behavior",
+        "Perception of Indians Abroad"
+      ],
+      "mainIdeas": [
+        "The misbehavior of a few Indian tourists overseas negatively impacts the global perception of all Indians.",
+        "Social media plays a key role in amplifying these incidents, making the damage to national reputation widespread.",
+        "Citizens effectively pay a price for the misconduct of their compatriots due to the shared nature of national identity and reputation."
+      ]
+    },
+    {
       "id": "1795765264731lhlofg",
       "url": "https://timesofindia.indiatimes.com/toi-plus/business-economy/how-to-make-chips-less-crunchy/amp_articleshow/136107162.cms",
       "title": "How To Make Chips Less Crunchy",
@@ -11455,5 +11480,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-30T07:22:34.237Z"
+  "lastUpdated": "2026-12-01T15:17:20.984Z"
 }
