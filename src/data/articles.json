@@ -1,6 +1,56 @@
 {
   "articles": [
     {
+      "id": "1796453873956i3ec79",
+      "url": "https://www.livemint.com/opinion/online-views/xi-trump-putin-shenzhen-summit-implications-for-india-11796101510904.html",
+      "title": "The geopolitics of a post-APEC world: think Cairo, not Yalta",
+      "metadataRaw": "Dec 1, 2026 Anushka Saxena Mint",
+      "publishedDate": "2026-12-01T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-05T06:57:53.956Z",
+      "summary": "A recent high-level meeting between the US, Chinese, and Russian leaders resembles the 1943 Cairo Conference rather than a traditional great-power division of the world. In this new arrangement, major superpowers are looking out for their own economic, energy, and nuclear interests while leaving smaller nations to fend for themselves. For India, this shift means it can no longer rely on US backing against China or assume that superpower stability guarantees regional security.",
+      "topics": [
+        "Geopolitics",
+        "International Relations",
+        "Global Trade"
+      ],
+      "issues": [
+        "US-China-Russia Trilateral Dynamics",
+        "Taiwan's Territorial Status"
+      ],
+      "mainIdeas": [
+        "The recent meeting between the US, China, and Russia focuses on protecting superpower privileges and managing their own rivalries rather than redrawing global borders.",
+        "China is successfully using historical precedents like the Cairo Conference to legitimize its territorial claims over Taiwan on the global stage.",
+        "India must prepare for a more dangerous security environment where it cannot rely on superpowers to protect its regional interests, energy supplies, or nuclear deterrence."
+      ]
+    },
+    {
+      "id": "17964538692369zxcd5",
+      "url": "https://www.firstpost.com/opinion/from-zhukov-to-ukraine-time-to-rethink-land-warfare-in-the-age-of-drones-14063815.html",
+      "title": "From Zhukov to Ukraine: Time to rethink land warfare in the age of drones",
+      "metadataRaw": "Dec 1, 2026 Anil Raman Firstpost",
+      "publishedDate": "2026-12-01T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-05T06:57:49.236Z",
+      "summary": "Drones, precision weapons, and constant surveillance are fundamentally changing land warfare, making traditional massed troop movements and large armoured attacks extremely risky. Drawing lessons from historical military doctrines and the ongoing war in Ukraine, the author argues that ground forces must abandon outdated methods of mass concentration. Instead, armies should rely on dispersed formations, organic drone units, and ground-launched missiles to achieve tactical success.",
+      "topics": [
+        "Military Strategy",
+        "Defense Technology",
+        "Geopolitics"
+      ],
+      "issues": [
+        "Modernization of Land Warfare",
+        "Military Doctrine and Drone Integration"
+      ],
+      "mainIdeas": [
+        "Constant battlefield surveillance and advanced strike weapons make it virtually impossible to secretly gather and move large military formations without being detected and destroyed.",
+        "Controlling physical territory remains the ultimate measure of military victory, meaning land armies must adapt their offensive tactics rather than abandon ground combat altogether.",
+        "Ground forces must build their own organic air support and strike capabilities using drones, loitering munitions, and missiles rather than depending entirely on a stretched air force."
+      ]
+    },
+    {
       "id": "1796138235172twdz2p",
       "url": "https://timesofindia.indiatimes.com/toi-plus/international/so-few-cost-so-many-of-us/articleshow/136225852.cms",
       "title": "So few cost so many of us",
@@ -11502,5 +11552,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-04T00:35:56.189Z"
+  "lastUpdated": "2026-12-05T06:57:54.491Z"
 }
