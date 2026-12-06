@@ -76,6 +76,31 @@
       ]
     },
     {
+      "id": "1796539673683kmtcz",
+      "url": "https://indianexpress.com/article/opinion/columns/alice-huang-chinese-espionage-america-jensen-nvidia-10979802",
+      "title": "Beyond Alice Huang, the expanding footprint of Chinese espionage in America",
+      "metadataRaw": "Nov 26, 2026 Amit Kumar Indian Express",
+      "publishedDate": "2026-11-26T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-06T06:47:53.684Z",
+      "summary": "Recent high-profile controversies highlight a broader, decades-long pattern of extensive Chinese espionage and influence operations inside the United States. Data shows that the US Department of Justice has successfully prosecuted numerous cases involving traditional spying, political interference, and the theft of commercial technology. These illegal efforts heavily target America's tech and business sectors, particularly as the two nations compete for global supremacy.",
+      "topics": [
+        "National Security",
+        "Technology and Business",
+        "Law Enforcement"
+      ],
+      "issues": [
+        "Chinese Espionage and Intellectual Property Theft",
+        "US Export Controls on Advanced Technology"
+      ],
+      "mainIdeas": [
+        "China-linked spying and covert influence operations in the US are extensive, with the Justice Department securing numerous convictions over the past two decades.",
+        "Commercial and technological secrets—especially regarding semiconductors, AI, and corporate research—are the primary targets of these foreign operations.",
+        "While direct corporate theft has shifted, strict export controls have led to a sharp increase in illegal attempts to divert advanced hardware to China."
+      ]
+    },
+    {
       "id": "1795765264731lhlofg",
       "url": "https://timesofindia.indiatimes.com/toi-plus/business-economy/how-to-make-chips-less-crunchy/amp_articleshow/136107162.cms",
       "title": "How To Make Chips Less Crunchy",
@@ -11552,5 +11577,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-05T06:57:54.491Z"
+  "lastUpdated": "2026-12-06T06:47:54.156Z"
 }
