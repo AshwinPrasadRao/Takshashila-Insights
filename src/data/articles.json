@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "1796725794454ye3zms",
+      "url": "https://timesofindia.indiatimes.com/home/sunday-times/all-that-matters/dalai-lamas-succession-india-cant-let-us-script-its-response/amp_articleshow/136483814.cms",
+      "title": "Dalai Lama’s succession: India can’t let US script its response",
+      "metadataRaw": "Dec 6, 2026 Anushka Saxena Times of India",
+      "publishedDate": "2026-12-06T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-08T10:29:54.455Z",
+      "summary": "A US congressional panel has recommended that Washington partner with India and reject any future Dalai Lama successor chosen by China. This succession issue will directly impact India, as the Tibetan leadership and monasteries operate on Indian soil, and Beijing will likely retaliate if an Indian-backed successor gains widespread support. Instead of letting the US dictate the strategy, India needs to set its own clear plan, improve its internal coordination, and manage its own relationships with Tibetan leaders.",
+      "topics": [
+        "Geopolitics",
+        "Foreign Policy"
+      ],
+      "issues": [
+        "Dalai Lama Succession",
+        "India-China Relations"
+      ],
+      "mainIdeas": [
+        "The US wants to coordinate with India on the Dalai Lama's succession to block Beijing from installing its own candidate.",
+        "India will bear the brunt of Chinese pressure and retaliation if an Indian-supported successor is chosen.",
+        "India must establish its own clear preparation strategy and manage its relationship with Tibetan leaders independently rather than following the US lead."
+      ]
+    },
+    {
       "id": "1796453873956i3ec79",
       "url": "https://www.livemint.com/opinion/online-views/xi-trump-putin-shenzhen-summit-implications-for-india-11796101510904.html",
       "title": "The geopolitics of a post-APEC world: think Cairo, not Yalta",
@@ -11577,5 +11601,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-07T07:18:54.944Z"
+  "lastUpdated": "2026-12-08T10:29:54.984Z"
 }
