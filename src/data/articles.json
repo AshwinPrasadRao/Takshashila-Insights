@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "1797484739433e4mkkl",
+      "url": "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064",
+      "title": "The dam China is building in Tibet has a new engineering breakthrough: What it means for India",
+      "metadataRaw": "Dec 13, 2026 Dr Y Nithiyanandam Indian Express",
+      "publishedDate": "2026-12-13T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-17T05:18:59.434Z",
+      "summary": "China is making major engineering progress on a massive hydroelectric dam in Tibet, located near the Indian border. Reports indicate that China has developed advanced, record-breaking turbine technology for this enormous 60-gigawatt project. This development raises serious concerns for India regarding water security, environmental safety, and regional stability.",
+      "topics": [
+        "Infrastructure",
+        "Energy",
+        "Geopolitics"
+      ],
+      "issues": [
+        "China-India Border Relations",
+        "Transboundary Water Security"
+      ],
+      "mainIdeas": [
+        "China is advancing construction on the world's largest hydroelectric project at Medog in Tibet.",
+        "China has successfully built record-breaking turbines to power this mega-dam.",
+        "The project's proximity to India and its massive scale pose potential security and environmental challenges for New Delhi."
+      ]
+    },
+    {
       "id": "179699919247816covl",
       "url": "https://www.firstpost.com/opinion/hans-morgenthau-political-realism-indias-strategic-autonomy-14065430.html",
       "title": "India’s strategic autonomy needs power, not just prestige",
@@ -11624,5 +11649,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-16T11:28:22.049Z"
+  "lastUpdated": "2026-12-17T05:19:00.210Z"
 }
