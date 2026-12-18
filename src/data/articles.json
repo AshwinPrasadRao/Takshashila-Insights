@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "id": "1797569131162eym1us",
+      "url": "https://www.deccanherald.com/opinion/from-alloys-to-mosaics-india-and-canada-rebuild-ties-through-pragmatism-4254283",
+      "title": "From alloys to mosaics: India and Canada rebuild ties through pragmatism",
+      "metadataRaw": "Dec 15, 2026 Anil Raman Deccan Herald",
+      "publishedDate": "2026-12-15T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-18T04:45:31.162Z",
+      "summary": "India and Canada have recently signed new agreements in Ottawa, driven by shared economic and strategic concerns regarding U.S. policies under President Donald Trump. Canada is actively reducing its heavy reliance on the U.S. by releasing updated national security and foreign policy frameworks. This shift in Canadian strategy has opened the door for both nations to repair their diplomatic relationship after a significant low point two years ago.",
+      "topics": [
+        "Geopolitics",
+        "Economics"
+      ],
+      "issues": [
+        "India-Canada Relations"
+      ],
+      "mainIdeas": [
+        "Unpredictable U.S. policies under President Trump are pushing Canada to diversify its international partnerships and reduce its heavy reliance on America.",
+        "Canada has quickly released new national security and foreign policy strategies to address these vulnerabilities.",
+        "This strategic shift by Canada creates a practical opportunity for India and Canada to rebuild their diplomatic and economic ties after recent tensions."
+      ]
+    },
+    {
       "id": "1797484739433e4mkkl",
       "url": "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064",
       "title": "The dam China is building in Tibet has a new engineering breakthrough: What it means for India",
@@ -11649,5 +11672,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-17T05:19:00.210Z"
+  "lastUpdated": "2026-12-18T04:45:32.436Z"
 }
