@@ -1,6 +1,56 @@
 {
   "articles": [
     {
+      "id": "1798176081630fvgr4o",
+      "url": "https://www.thinkchina.sg/economy/why-china-quietly-building-gold-fortress?ref=home-latest-articles",
+      "title": "Why China is quietly building a gold fortress",
+      "metadataRaw": "Dec 24, 2026 Anushka Saxena ThinkChina",
+      "publishedDate": "2026-12-24T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-25T05:21:21.630Z",
+      "summary": "China is steadily increasing its gold reserves and reshaping its domestic mining and trading rules to protect its financial system against potential Western sanctions. While this move creates a secure financial safety net and builds up Hong Kong as an independent trading hub, it does not mean China is abandoning the US dollar. Instead of preparing for war or backing its currency with gold, Beijing is carefully managing its purchases around market prices to insure its wealth against future restrictions.",
+      "topics": [
+        "Economics",
+        "Finance",
+        "Global Trade"
+      ],
+      "issues": [
+        "China's Gold Reserves",
+        "Currency and Financial Security"
+      ],
+      "mainIdeas": [
+        "China's aggressive gold buying is primarily an insurance policy against the risk of Western nations freezing its dollar assets, drawing lessons from the treatment of Russian and Venezuelan reserves.",
+        "Beijing is building a complete, domestic-controlled supply chain for gold—from overseas mining to new storage vaults in Hong Kong—to ensure it can trade and store the metal independently of Western financial hubs like London.",
+        "Despite these moves, China is not dropping the US dollar, as the vast majority of its reserves remain in foreign currencies and its gold purchases are strictly managed based on market prices."
+      ]
+    },
+    {
+      "id": "179817608377630wbo",
+      "url": "https://transhimalaya.fnvaworld.org/articles/beyond-medog-a-river-in-transformation",
+      "title": "Beyond Medog: A River in Transformation",
+      "metadataRaw": "Dec 22, 2026 Dr Y Nithiyanandam Trans Himalaya Journal, Vol 1, Edition 2",
+      "publishedDate": "2026-12-22T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-25T05:21:23.776Z",
+      "summary": "China is rapidly constructing the world's largest hydropower project at Medog on the Yarlung Tsangpo River in Tibet, raising critical questions about downstream impacts in India and Bangladesh. While the project will generate massive amounts of low-carbon electricity for distant Chinese cities, it significantly alters sediment flow, ecological health, and disaster risks in fragile mountain terrain. Because Beijing has withheld detailed environmental impact assessments and project specifications, downstream countries must rely on independent satellite monitoring, scientific research, and diplomatic efforts to secure better data-sharing and early-warning systems.",
+      "topics": [
+        "Energy & Infrastructure",
+        "Environmental Policy",
+        "Cross-Border Relations"
+      ],
+      "issues": [
+        "Transboundary River Management",
+        "Dams and Hydropower Development"
+      ],
+      "mainIdeas": [
+        "Large-scale dam construction on the Yarlung Tsangpo drastically reduces sediment flow and alters river ecosystems, posing long-term risks to downstream agricultural regions in India and Bangladesh.",
+        "Climate change, melting glaciers, and unstable terrain in Tibet increase the danger of sudden natural disasters like floods and landslides that can threaten downstream communities without adequate warning.",
+        "China's lack of transparency regarding project specifications and environmental assessments makes it crucial for India to establish independent scientific baselines, local monitoring networks, and reliable data-sharing agreements."
+      ]
+    },
+    {
       "id": "1797569131162eym1us",
       "url": "https://www.deccanherald.com/opinion/from-alloys-to-mosaics-india-and-canada-rebuild-ties-through-pragmatism-4254283",
       "title": "From alloys to mosaics: India and Canada rebuild ties through pragmatism",
@@ -11672,5 +11722,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-24T05:34:12.126Z"
+  "lastUpdated": "2026-12-25T05:21:24.225Z"
 }
