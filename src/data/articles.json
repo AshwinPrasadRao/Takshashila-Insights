@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "1798526254599l72mjg",
+      "url": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
+      "title": "Beyond retaliation: China’s export curbs",
+      "metadataRaw": "Dec 25, 2026 Amit Kumar The Hindu",
+      "publishedDate": "2026-12-25T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2026-12-29T06:37:34.599Z",
+      "summary": "China is rapidly expanding its system of export controls, moving past simple retaliation against the United States to actively block foreign access to advanced technologies. Over the last six years, Beijing has built a robust legal framework that restricts the movement of critical materials, robotics, AI, and related software. This comprehensive system now covers physical goods, technology transfers, and even the overseas deployment of technical personnel.",
+      "topics": [
+        "Technology",
+        "Global Trade",
+        "National Security"
+      ],
+      "issues": [
+        "Export Controls",
+        "US-China Tech Competition"
+      ],
+      "mainIdeas": [
+        "China has developed one of the world's most comprehensive export control systems to restrict foreign access to critical technologies and materials.",
+        "These trade restrictions have evolved beyond a tit-for-tat response to U.S. sanctions and now aim to permanently deny competitors access to advanced capabilities.",
+        "New regulations effectively close loopholes by controlling not just physical exports and software, but also technology licensing and the overseas movement of technical experts."
+      ]
+    },
+    {
       "id": "1798176081630fvgr4o",
       "url": "https://www.thinkchina.sg/economy/why-china-quietly-building-gold-fortress?ref=home-latest-articles",
       "title": "Why China is quietly building a gold fortress",
@@ -11722,5 +11747,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-28T05:37:29.058Z"
+  "lastUpdated": "2026-12-29T06:37:34.973Z"
 }
