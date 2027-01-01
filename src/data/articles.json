@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "1798783405091khpcql",
+      "url": "https://www.firstpost.com/opinion/india-must-rethink-its-bangladesh-policy-water-trade-and-security-cannot-be-negotiated-in-isolation-14069628.html#google_vignette",
+      "title": "India must rethink its Bangladesh policy: Water, trade and security cannot be negotiated in isolation",
+      "metadataRaw": "Dec 29, 2026 Yusuf T. Unjhawala Firstpost",
+      "publishedDate": "2026-12-29T00:00:00.000Z",
+      "type": "opinion",
+      "source": "Takshashila Opinion",
+      "dateAdded": "2027-01-01T06:03:25.091Z",
+      "summary": "India's generous economic and infrastructure aid to Bangladesh has not stopped Dhaka from deepening its military ties with China, including a recent fighter jet purchase. The author argues that New Delhi must stop relying on goodwill and unilateral aid, and instead reset ties based on strict reciprocity. Using the upcoming water-sharing negotiations as a starting point, India should bundle water, trade, and security into a single comprehensive agreement.",
+      "topics": [
+        "Foreign Policy",
+        "Regional Security",
+        "Bilateral Relations"
+      ],
+      "issues": [
+        "India-Bangladesh Relations",
+        "Chinese Military Influence in South Asia"
+      ],
+      "mainIdeas": [
+        "Financial aid and development projects do not automatically buy strategic loyalty or prevent Bangladesh from partnering militarily with China.",
+        "India needs to stop offering one-sided concessions and demand clear, reciprocal commitments on trade, transit, and security.",
+        "India should use the expired water-sharing treaty as leverage to force a broader, comprehensive 10-year cooperation agreement with Bangladesh."
+      ]
+    },
+    {
       "id": "1798526254599l72mjg",
       "url": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
       "title": "Beyond retaliation: China’s export curbs",
@@ -11747,5 +11772,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-31T05:44:20.272Z"
+  "lastUpdated": "2027-01-01T06:03:25.810Z"
 }
